@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartikey — Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of Kartikey — AI & ML Enthusiast, Developer, and Problem Solver." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===================== CUSTOM CURSOR ===================== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===================== SCROLL PROGRESS BAR ===================== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-content">
+      <p class="loading-text" id="loadingText">Loading Portfolio...</p>
+      <div class="loading-bar-track">
+        <div class="loading-bar-fill" id="loadingBarFill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">K.</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+      <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+      <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+      <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <!-- Theme toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <!-- Download CV button -->
+      <!-- Replace resume.pdf with the path to your actual resume file -->
+      <a href="https://drive.google.com/file/d/1PdLTOgB1P1VOH3fgSVs2OIdyhYbgZhXd/view?usp=sharing" target="_blank"
+        class="btn-gradient btn-sm">Download CV</a>
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="hero">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <div class="hero-inner">
+      <div class="hero-photo" id="heroPhoto">
+        <div class="photo-frame">
+          <!-- Replace profile.jpg with your actual profile photo -->
+          <img src="profile.jpg" alt="Profile Photo" />
+        </div>
+      </div>
+      <div class="hero-text">
+        <!-- Replace with your name -->
+        <h1 class="hero-name" id="heroName">KARTIKEY</h1>
+        <p class="hero-subtitle" id="heroSubtitle">
+          <span class="gradient-text typewriter" id="typewriterText"></span><span class="typewriter-cursor">|</span>
+        </p>
+        <div class="hero-cta" id="heroCta">
+          <!-- Replace resume.pdf with the path to your actual resume file -->
+          <a href="https://drive.google.com/file/d/1PdLTOgB1P1VOH3fgSVs2OIdyhYbgZhXd/view?usp=sharing" target="_blank"
+            class="btn-gradient magnetic-btn">Download CV</a>
+          <a href="#contact" class="btn-outline magnetic-btn">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="section about" id="about">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <h2 class="section-heading">ABOUT</h2>
+    <div class="about-inner about-inner--centered">
+      <div class="about-bio">
+        <!-- Replace this paragraph with your own bio -->
+        <p class="about-paragraph">
+          I'm Kartikey Mishra, a Computer Science and Engineering student at Lovely Professional University. I
+          specialize in Artificial Intelligence and Machine Learning, with a strong background in competitive
+          programming and full-stack web development. I've built projects ranging from AI-powered storytelling platforms
+          to hyperspectral anomaly detection systems, and even filed a patent at the Indian Patent Office. I am
+          passionate about applying my skills in C++, Python, and modern web frameworks like React to build innovative,
+          efficient, and user-centered solutions. Always eager to learn, adapt, and solve challenging problems.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <section class="section skills" id="skills">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <h2 class="section-heading">SKILLS</h2>
+    <div class="skills-inner">
+      <div class="tech-skills">
+        <h3 class="skills-subheading">Technical Skills</h3>
+        <!-- Replace skill names and percentages as needed -->
+        <div class="skill-row" data-percent="90">
+          <span class="skill-num">01</span>
+          <span class="skill-name">C++</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+        <div class="skill-row" data-percent="85">
+          <span class="skill-num">02</span>
+          <span class="skill-name">Python</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+        <div class="skill-row" data-percent="80">
+          <span class="skill-num">03</span>
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+        <div class="skill-row" data-percent="75">
+          <span class="skill-num">04</span>
+          <span class="skill-name">Java</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+        <div class="skill-row" data-percent="80">
+          <span class="skill-num">05</span>
+          <span class="skill-name">ReactJS</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+        <div class="skill-row" data-percent="75">
+          <span class="skill-num">06</span>
+          <span class="skill-name">Node.js / Express</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+        <div class="skill-row" data-percent="85">
+          <span class="skill-num">07</span>
+          <span class="skill-name">Scikit-learn</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+        <div class="skill-row" data-percent="80">
+          <span class="skill-num">08</span>
+          <span class="skill-name">TensorFlow</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+        <div class="skill-row" data-percent="75">
+          <span class="skill-num">09</span>
+          <span class="skill-name">MySQL</span>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="soft-skills">
+        <h3 class="skills-subheading">Soft Skills & Tools</h3>
+        <div class="soft-skills-tags">
+          <span class="pill-tag">Problem-Solving</span>
+          <span class="pill-tag">Team Work</span>
+          <span class="pill-tag">Adaptability</span>
+          <span class="pill-tag">Quick-Learning</span>
+          <span class="pill-tag">Git & GitHub</span>
+          <span class="pill-tag">Postman</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <section class="section projects" id="projects">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <h2 class="section-heading">PROJECTS</h2>
+    <div class="projects-grid">
+
+      <!-- Project Card 1 -->
+      <div class="project-card tilt-card">
+        <!-- Replace project1.jpg with your actual project screenshot -->
+        <img src="project2.jpg" alt="StorySprout Screenshot" class="project-img" />
+        <h3 class="project-title">STORYSPROUT: AI STORYTELLING</h3>
+        <p class="project-desc">A full-stack AI web app that generates creative stories instantly based on user prompts.
+          Built entirely from scratch handling both frontend and modern backend architecture. Powered by Cohere AI API.
+        </p>
+        <a href="https://github.com/spect0er/StorySprout" target="_blank" rel="noopener noreferrer"
+          class="btn-gradient btn-sm">View Repo</a>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div class="project-card tilt-card">
+        <!-- Replace project2.jpg with your actual project screenshot -->
+        <img src="project1.jpg" alt="Anomaly Detection Screenshot" class="project-img" />
+        <h3 class="project-title">HYPERSPECTRAL ANOMALY DETECTION</h3>
+        <p class="project-desc">An anomaly detection system for remote-sensing data utilizing Isolation Forest and
+          Random Forest classifiers. Engineered complex spectral features leading to significant improvements in
+          detection accuracy.</p>
+        <a href="https://github.com/spect0er/-Anomaly-Detection-in-Hyperspectral-Image-Processing" target="_blank"
+          rel="noopener noreferrer" class="btn-gradient btn-sm">View Repo</a>
+      </div>
+
+      <!-- Project Card 3 -->
+      <div class="project-card tilt-card">
+        <!-- Replace project3.jpg with your actual project screenshot -->
+        <img src="project3.jpg" alt="Portfolio Screenshot" class="project-img" />
+        <h3 class="project-title">PERSONAL PORTFOLIO</h3>
+        <p class="project-desc">A modern, responsive personal portfolio website built with pure HTML, CSS, and vanilla
+          JavaScript featuring GSAP animations, an editorial dark theme design, and a custom cursor experience.</p>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-gradient btn-sm">View Repo</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATES SECTION ===================== -->
+  <section class="section certificates" id="certificates">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <h2 class="section-heading">CERTIFICATES</h2>
+    <div class="certificates-grid">
+
+      <!-- Certificate Card 1 -->
+      <div class="cert-card">
+        <!-- Replace cert1.jpg with your actual certificate image -->
+        <img src="flames.jpg" alt="Certificate 1" class="cert-img" />
+        <h3 class="cert-name">Full Stack(MERN) with GenAI</h3>
+        <a href="https://drive.google.com/file/d/11uvFfYyCBNbJ_hz9WbUiiK4hjHMOlfsr/view?usp=drive_link" target="_blank"
+          rel="noopener noreferrer" class="btn-gradient btn-sm">View Certificate</a>
+      </div>
+
+      <!-- Certificate Card 2 -->
+      <div class="cert-card">
+        <!-- Replace cert2.jpg with your actual certificate image -->
+        <img src="chatgpt.jpg" alt="Certificate 2" class="cert-img" />
+        <h3 class="cert-name">ChatGPT-4 Prompt Engineering: ChatGPT, Generative AI & LLM
+        </h3>
+        <a href="http://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_014157693153288192147/1-6eb6fb6d-48e1-41ce-970f-7ee4facdf05c.pdf"
+          target="_blank" rel="noopener noreferrer" class="btn-gradient btn-sm">View Certificate</a>
+      </div>
+
+      <!-- Certificate Card 3 -->
+      <div class="cert-card">
+        <!-- Replace cert3.jpg with your actual certificate image -->
+        <img src="coursera.jpg" alt="Certificate 3" class="cert-img" />
+        <h3 class="cert-name">C for Everyone</h3>
+        <a href="https://coursera.org/share/1043c81a91bd96979471fe04085ecff3" target="_blank" rel="noopener noreferrer"
+          class="btn-gradient btn-sm">View Certificate</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== ACHIEVEMENTS SECTION ===================== -->
+  <section class="section achievements" id="achievements">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <h2 class="section-heading">ACHIEVEMENTS</h2>
+    <div class="achievements-grid">
+
+      <div class="achievement-card achievement-gold">
+        <span class="achievement-icon">🏆</span>
+        <h3 class="achievement-title">Patent Filed</h3>
+        <p class="achievement-desc">Patent application filed and currently under review at the Indian Patent Office
+          (IPR), Government of India</p>
+      </div>
+
+      <div class="achievement-card achievement-purple">
+        <span class="achievement-icon">💻</span>
+        <h3 class="achievement-title">LeetCode</h3>
+        <p class="achievement-desc">Solved 150+ problems on LeetCode demonstrating strong DSA and problem-solving skills
+        </p>
+      </div>
+
+      <div class="achievement-card achievement-blue">
+        <span class="achievement-icon">🚩</span>
+        <h3 class="achievement-title">Hackathon Participant</h3>
+        <p class="achievement-desc">Participated in Encrypt-Edge: Capture the Flag (CTF) hackathon in January 2024</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION SECTION ===================== -->
+  <section class="section education" id="education">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <h2 class="section-heading">EDUCATION</h2>
+    <div class="timeline">
+      <div class="timeline-line"></div>
+
+      <!-- Education Node 1 -->
+      <div class="timeline-node node-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="tl-degree">B.Tech Computer Science and Engineering</h3>
+          <p class="tl-institution">Lovely Professional University (Punjab, India)</p>
+          <p class="tl-year">August 2023 — Present</p>
+          <p class="tl-desc">CGPA: 8.23</p>
+        </div>
+      </div>
+
+      <!-- Education Node 2 -->
+      <div class="timeline-node node-right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="tl-degree">Intermediate (XII)</h3>
+          <p class="tl-institution">B.N.S.D (Kanpur, India)</p>
+          <p class="tl-year">April 2020 — March 2022</p>
+          <p class="tl-desc">Percentage: 81%</p>
+        </div>
+      </div>
+
+      <!-- Education Node 3 -->
+      <div class="timeline-node node-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3 class="tl-degree">Matriculation (X)</h3>
+          <p class="tl-institution">Pt. Deen Dayal Upadhyaya Sanatan Dharma Vidyalaya</p>
+          <p class="tl-year">April 2018 — March 2020</p>
+          <p class="tl-desc">Percentage: 89% (Kanpur, India)</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== RESUME SECTION ===================== -->
+  <section class="section resume-section" id="resume">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <div class="resume-inner">
+      <h2 class="resume-heading">EXPLORE MY<br />COMPLETE JOURNEY</h2>
+      <div class="resume-btn-wrap">
+        <!-- Replace resume.pdf with the path to your actual resume file -->
+        <a href="https://drive.google.com/file/d/1PdLTOgB1P1VOH3fgSVs2OIdyhYbgZhXd/view?usp=sharing" target="_blank"
+          class="btn-gradient btn-lg shimmer-btn">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section class="section contact" id="contact">
+    <div class="embers" aria-hidden="true"></div>
+    <div class="scanline-overlay"></div>
+    <h2 class="section-heading">CONTACT</h2>
+    <div class="contact-inner">
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="userName" name="user_name" required autocomplete="off" />
+          <label for="userName">Full Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="userEmail" name="user_email" required autocomplete="off" />
+          <label for="userEmail">Email ID</label>
+        </div>
+        <div class="form-group">
+          <textarea id="userMessage" name="message" rows="4" required></textarea>
+          <label for="userMessage">Message</label>
+        </div>
+        <button type="submit" class="btn-gradient magnetic-btn">Send Message</button>
+        <p class="form-success" id="formSuccess">Message sent successfully!</p>
+      </form>
+
+      <div class="contact-info">
+        <!-- Replace with your actual email -->
+        <a href="mailto:mkartikey670@gmail.com" class="contact-link" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-envelope"></i> mkartikey670@gmail.com
+        </a>
+        <!-- Replace # with your GitHub profile URL -->
+        <a href="https://github.com/spect0er" class="contact-link" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <!-- Replace # with your LinkedIn profile URL -->
+        <a href="https://linkedin.com/in/mishra-kartikey" class="contact-link" target="_blank"
+          rel="noopener noreferrer">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <!-- Replace with your name -->
+    <p>&copy; 2026 Kartikey Mishra. All rights reserved.</p>
+  </footer>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
